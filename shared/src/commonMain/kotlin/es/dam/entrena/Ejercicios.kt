@@ -11,10 +11,14 @@ package es.dam.entrena
  * CALIBRACIÓN (rúbrica CE d: «dos umbrales calibrados con datos»): los valores se ajustan con tu tabla
  * de medidas. En «Pruebas y medidas» se ve el ángulo y el mínimo de cada repetición. Si los cambias,
  * cámbialos aquí y en la tabla del informe.
+ *
+ * Medidas en el ordenador (28/11): sentadilla de pie 168–178°; al bajar, el último ángulo que el
+ * modelo llega a ver es unos 113° (más abajo pierde las rodillas y no da medida).
+ * Regla: abajo = mínimo visto + ~10° → 125°; arriba = de pie − ~15° → 160°.
  */
 enum class Ejercicio(val nombre: String, val umbralAbajo: Float, val umbralArriba: Float) {
     /** En la sentadilla las dos rodillas se doblan igual: se usa la MEDIA de las dos. */
-    SENTADILLA("Sentadillas", umbralAbajo = 100f, umbralArriba = 160f),
+    SENTADILLA("Sentadillas", umbralAbajo = 125f, umbralArriba = 160f),
 
     /** En la zancada se adelanta una pierna (cada vez una): se usa la rodilla MÁS doblada. */
     ZANCADA("Zancadas", umbralAbajo = 110f, umbralArriba = 160f);

@@ -59,6 +59,16 @@ La lista completa está en `Ordenes.kt` (`SINONIMOS`). La orden se busca en **to
 
 Dos umbrales (histéresis): entre ellos no cambia nada, así el temblor del modelo no suma repeticiones falsas. Los valores están en `Ejercicios.kt` y se calibran con la tabla de medidas del informe (en *Pruebas y medidas* se ve el ángulo y el mínimo de cada repetición).
 
+## Pruebas en Android
+
+La app de Android se ha probado en el emulador de Android Studio (Pixel 8). En este portátil el
+emulador no consigue leer la webcam (la imagen de la cámara sale en negro en cualquier emulador,
+incluida la app Cámara del propio Android), así que en el vídeo la parte de Android usa el modo
+**«Sin cámara»** del panel de Pruebas: la postura la genera el maniquí y el resto (voz, permisos,
+botones, conteo, pausa con brazos en cruz y avance automático) funciona igual. El código de la
+cámara de Android es el de los Temas 5 y 6 sin cambios. El conteo con cámara real se enseña en
+la app de escritorio.
+
 ## Estructura
 
 | Archivo (shared/src/commonMain) | Qué hace |
@@ -74,4 +84,6 @@ Dos umbrales (histéresis): entre ellos no cambia nada, así el temblor del mode
 
 Trabajo individual: **Marco Maretti Escrig**.
 
-<!-- Completa aquí, con sinceridad, qué has hecho tú y qué ayudas has usado (proyectos de los Temas 4–6, asistente de IA, etc.). -->
+- **Base:** proyecto del Tema 6 del profesor (cámara, postura, maniquí y permisos) y código de voz del Tema 5.
+- **Ayudas:** he usado un asistente de IA (Claude) para escribir parte del código, el diseño de Figma y el informe, siguiendo los temas del módulo.
+- **Hecho por mí:** las pruebas en el ordenador y en el emulador, las medidas para calibrar el umbral de la sentadilla (de 100° a 125°), el vídeo y la revisión de la app.
